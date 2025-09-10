@@ -1,0 +1,15 @@
+{{ "🚀 " if use_emojis else "" }}{{ company_name }} {{ "is hosting" if company_name else "Join us for" }} {{ event.title }}!
+
+{{ event.description }}
+
+{{ "🎤 Speakers:" if use_emojis else "Speakers:" }} {% if event.speakers_list %}
+- {{ event.speakers_list | join("\n- ") }}
+{% else %}- To be announced
+{% endif %}
+
+{{ "📅" if use_emojis else "Date:" }} {{ event.start_display }}{% if event.end_display %} – {{ event.end_display }}{% endif %}
+{{ "📍" if use_emojis else "Location:" }} {{ event.location }}
+
+{{ cta_style }}: {{ event.registration_url }}
+
+{{ hashtags_line }}

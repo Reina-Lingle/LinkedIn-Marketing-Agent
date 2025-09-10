@@ -1,0 +1,31 @@
+{
+  "event": {
+    "event_id": "revops-roundtable",
+    "title": "RevOps Roundtable",
+    "date": "2025-10-29",
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "timezone": "America/Los_Angeles",
+    "location": "Online",
+    "description": "Tactics for pipeline visibility, forecasting, and cross-functional alignment.",
+    "speakers": "Jamie Lee; Morgan Patel",
+    "registration_url": "https://example.com/register/revops-roundtable",
+    "banner_image_path": "/workspace/assets/revops.png",
+    "date_str": "2025-10-29",
+    "start_time_str": "11:00",
+    "end_time_str": "12:00",
+    "start_display": "Oct 29, 2025 \u2022 11:00 AM PDT",
+    "end_display": "Oct 29, 2025 \u2022 12:00 PM PDT",
+    "speakers_list": [
+      "Jamie Lee",
+      "Morgan Patel"
+    ]
+  },
+  "files": [
+    "announcement.md",
+    "reminder_day_before.md",
+    "reminder_week.md",
+    "thankyou.md"
+  ],
+  "generated_at": "2025-09-10T03:19:33.855066Z"
+}

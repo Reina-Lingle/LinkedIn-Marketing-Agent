@@ -1,0 +1,10 @@
+{{ "🚨 " if use_emojis else "" }}Tomorrow: {{ event.title }}
+
+{{ "Time:" if not use_emojis else "🕒" }} {{ event.start_display }}
+{{ "Where:" if not use_emojis else "📍" }} {{ event.location }}
+
+Bring your questions for {{ event.speakers_list | join(", ") if event.speakers_list else "our speakers" }}.
+
+{{ cta_style }}: {{ event.registration_url }}
+
+{{ hashtags_line }}
