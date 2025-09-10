@@ -1,0 +1,31 @@
+{
+  "event": {
+    "event_id": "ai-summit-oct",
+    "title": "AI Strategy Summit",
+    "date": "2025-10-22",
+    "start_time": "09:00",
+    "end_time": "10:30",
+    "timezone": "America/Los_Angeles",
+    "location": "Online",
+    "description": "A practical session on aligning AI initiatives with business outcomes.",
+    "speakers": "Alex Rivera; Priya Shah",
+    "registration_url": "https://example.com/register/ai-summit-oct",
+    "banner_image_path": "/workspace/assets/ai-summit.png",
+    "date_str": "2025-10-22",
+    "start_time_str": "09:00",
+    "end_time_str": "10:30",
+    "start_display": "Oct 22, 2025 \u2022 09:00 AM PDT",
+    "end_display": "Oct 22, 2025 \u2022 10:30 AM PDT",
+    "speakers_list": [
+      "Alex Rivera",
+      "Priya Shah"
+    ]
+  },
+  "files": [
+    "announcement.md",
+    "reminder_day_before.md",
+    "reminder_week.md",
+    "thankyou.md"
+  ],
+  "generated_at": "2025-09-10T03:19:33.854596Z"
+}

@@ -1,0 +1,9 @@
+{{ "⏰ " if use_emojis else "" }}One week until {{ event.title }}!
+
+What you'll learn:
+- {{ event.description | truncate(240, True, '…') }}
+
+{{ "🗓️" if use_emojis else "When:" }} {{ event.start_display }}
+{{ "🔗" if use_emojis else "Register:" }} {{ event.registration_url }}
+
+{{ hashtags_line }}
